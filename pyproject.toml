@@ -11,7 +11,7 @@ requires-python = ">=3.10"
 dependencies = ["pyyaml>=6,<7", "tzdata"]
 
 [project.optional-dependencies]
-dev = ["pytest>=8", "ruff>=0.6"]
+dev = ["pytest>=8", "ruff>=0.17.7"]
 
 [project.scripts]
 emberpost = "warmup.cli:main"
